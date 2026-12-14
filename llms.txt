@@ -1,0 +1,19 @@
+# java-course-order-domain-mail
+
+> Spring service for course order notices and sending-domain DNS onboarding.
+
+## What this repository proves
+
+User outcome: Order-phase decisions and domain DNS setup in one small Spring service.
+Use case: course-order-email
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: java
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `/v1/email/send`
+
+Infrai capabilities used: dns.domain.add, dns.record.upsert, email.domain.verify, email.send
+Runnable entry points: see README.md
+Verification sources: `src/test/java/example/learning/CourseOrderServiceTest.java`, `src/test/java/example/learning/CourseOrderControllerTest.java`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
